@@ -1,5 +1,18 @@
 # coze-ai-models
 
+<!-- techdou-show:begin -->
+
+![Coze AI Models — 按任务选择并调用模型](.github/readme/techdou-show.webp)
+
+按任务选择 Coze 模型，在本地通过网关脚本进行对话、生成图像和视频、处理语音或生成向量。
+
+**可以这样问**
+
+> 帮我选一个 Coze 语音识别模型，把这段访谈音频转成文字。
+
+<!-- techdou-show:end -->
+
+
 一个 Claude Code / ZCode 等 agent 技能（skill）：适配并调用 Coze 平台全部 AI 模型能力——LLM 对话/流式/视觉理解、生图、生视频、TTS 语音合成、ASR 语音识别、Embedding。模型选型、参数细节、各家差异全部沉淀在 `references/` 下的分域指南里，agent 按需查阅，不必每次试探 API。
 
 ## 能力分域
